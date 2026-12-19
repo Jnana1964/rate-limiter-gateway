@@ -18,11 +18,7 @@
 
 <p><b>Limit smarter. Block fairly. Prove it under concurrency.</b></p>
 
-<p>
-<b>Live demo:</b> <a href="https://rate-limiter-gateway-tb6n.onrender.com/demo">rate-limiter-gateway-tb6n.onrender.com/demo</a>
-·
-<b>API:</b> <a href="https://rate-limiter-gateway-tb6n.onrender.com/">rate-limiter-gateway-tb6n.onrender.com</a>
-</p>
+
 
 <p>Hosted on Render's free tier, so the first request after a period of inactivity can take up to a minute while the server wakes up.</p>
 
