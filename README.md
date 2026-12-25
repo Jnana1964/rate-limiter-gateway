@@ -291,6 +291,6 @@ if the README pretended these gaps didn't exist.
 **Bollu Jnana Keerthana**
 B.Tech Computer Science and Engineering · SRM Institute of Science and Technology
 
-[GitHub](https://github.com/Jnana1964) · [Portfolio](https://jnana1964.github.io)
+[GitHub](https://github.com/Jnana1964) · [Portfolio](https://jnana1964.github.io) . jnanabollu@gmail.com
 
 </div>
